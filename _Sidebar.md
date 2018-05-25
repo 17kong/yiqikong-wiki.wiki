@@ -2,6 +2,11 @@
 
 * [部署](https://github.com/17kong/yiqikong-wiki/wiki/Deploy)
 
+## Gateway
+
+### 仪器控网关
+* [Gateway(node)](http://github.com/17kong/yiqikong-wiki/wiki/17Kong_Gateway)
+
 ## API
 
 ### [User](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_User)
