@@ -26,6 +26,12 @@
 * [API(v1 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
     * [审核](http://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
 
+    
+### [Reserve](http://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+
+* [API(v1 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+    * [reserve](http://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+
 ## 附录
 
 * [改动日志](https://github.com/17kong/yiqikong-wiki/blob/master/CHANGELOG.md)
