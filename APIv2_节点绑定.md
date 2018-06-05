@@ -1,0 +1,91 @@
+# 绑定接口
+
+* [获取多个绑定](#user-content-获取多个绑定)
+* [添加绑定](#user-content-添加绑定)
+
+> 请及时更新文档 任何人发现文档和接口不符请及时通知团队维护者
+
+## 获取多个绑定
+
+通用获取仪器控多绑定接口
+
+```
+GET /user/node
+```
+
+### 参数
+
+``` javascript
+{
+  "user": 1, // 仪器控用户ID
+  "sortby": "user", // 排序字段
+  "order": "desc", // 排序方式
+  "limit": [0, 20], // 分页筛选
+}
+```
+
+### 响应
+
+``` javascript
+Status: 200 OK
+-
+{
+  "total": 200,
+  "data": [
+    {
+      "user": 1, // 仪器控用户id
+      "lab_name": "西南大学大型仪器管理系统", // 节点名称
+      "lab_id": "swu", // 节点ID
+      "source_id": 1, // 节点用户ID
+      "email": "jipeng.huang@geneegroup.com", // 节点用户邮箱
+      "role": ["普通用户", "中心管理员"], // 节点用户角色
+      "type": ["学生"], // 节点用户人员类型
+      "group": ["西南大学", "什么学院"], // 节点用户组织机构
+      "ctime": "2018-01-01 00:00:00",
+    },
+    ...
+  ]
+}
+```
+
+## 添加绑定
+
+通用添加仪器控用户接口
+
+```
+POST /user/node
+```
+
+### 参数
+
+``` javascript
+{
+  "user": 1, // 仪器控用户id
+  "lab": 'swu', // 绑定站点id
+  "email": "17kong@geneegroup.com", // 绑定用户邮箱
+  "code": "283ujandu21p23maj", // 绑定用户凭证
+  "source_id": 1, // 绑定用户id
+}
+```
+
+### 响应
+
+``` javascript
+Status: 200 OK
+-
+{
+  "user": 1, // 仪器控用户id
+  "lab_name": "西南大学大型仪器管理系统", // 节点名称
+  "lab_id": "swu", // 节点ID
+  "source_id": 1, // 节点用户ID
+  "email": "jipeng.huang@geneegroup.com", // 节点用户邮箱
+  "role": ["普通用户", "中心管理员"], // 节点用户角色
+  "type": ["学生"], // 节点用户人员类型
+  "group": ["西南大学", "什么学院"], // 节点用户组织机构
+  "ctime": "2018-01-01 00:00:00"
+}
+```
+
+``` javascript
+Status: 400 Bad Request
+```
