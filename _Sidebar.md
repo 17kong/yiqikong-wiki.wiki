@@ -17,6 +17,12 @@
     * [模板邮件](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_Mail)
     * [节点绑定](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_节点绑定)
 
+### [Equipment](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_仪器服务)
+
+* [API(v1 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/APIv1_仪器服务)
+    * [仪器服务](http://github.com/17kong/yiqikong-wiki/wiki/APIv1_仪器服务)
+    * [仪器培训](http://github.com/17kong/yiqikong-wiki/wiki/APIv1_仪器培训)
+
 ### [Sample](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
 
 * [API(v2 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
