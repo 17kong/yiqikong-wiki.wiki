@@ -43,6 +43,11 @@
 * [API(v1 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
     * [审核](http://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
 
+### [Recode](http://github.com/17kong/yiqikong-wiki/wiki/API_Recode)
+
+* [API(v1 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/API_Recode)
+    * [使用记录](http://github.com/17kong/yiqikong-wiki/wiki/API_Recode)
+
 ## 附录
 
 * [改动日志](https://github.com/17kong/yiqikong-wiki/blob/master/CHANGELOG.md)
