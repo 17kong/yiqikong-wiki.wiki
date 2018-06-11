@@ -17,12 +17,12 @@ GET /user/node
 
 ``` javascript
 {
-  "user": 1, // 仪器控用户ID
-  "lab_id": "swu", // 节点标志
-  "source_id": 1, // 用户在该节点的id
-  "sortby": "user", // 排序字段
-  "order": "desc", // 排序方式
-  "limit": [0, 20], // 分页筛选
+  "user": 1, // 可选 仪器控用户ID
+  "lab_id": "swu", // 可选 节点标志
+  "source_id": 1, // 可选 用户在该节点的id
+  "sortby": "user", // 可选 排序字段
+  "order": "desc", // 可选 排序方式
+  "limit": [0, 20], // 可选 分页筛选
 }
 ```
 
