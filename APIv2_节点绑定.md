@@ -8,7 +8,7 @@
 
 ## 获取多个绑定
 
-通用获取仪器控多绑定接口
+> 通用获取仪器控多绑定接口
 
 ```
 GET /user/node
@@ -79,6 +79,7 @@ POST /user/node
 Status: 200 OK
 -
 {
+  "id": 1, // 绑定记录ID
   "user": 1, // 仪器控用户id
   "lab_name": "西南大学大型仪器管理系统", // 节点名称
   "lab_id": "swu", // 节点ID
@@ -97,7 +98,8 @@ Status: 400 Bad Request
 
 ## 解除绑定
 
-通用解除仪器控节点绑定接口
+> 通用解除仪器控节点绑定接口
+> 此处id为绑定记录的id
 
 ```
 DELETE /user/node/:id
