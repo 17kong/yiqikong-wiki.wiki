@@ -2,6 +2,7 @@
 
 * [获取多个绑定](#user-content-获取多个绑定)
 * [添加绑定](#user-content-添加绑定)
+* [解除绑定](#user-content-解除绑定)
 
 > 请及时更新文档 任何人发现文档和接口不符请及时通知团队维护者
 
@@ -52,7 +53,7 @@ Status: 200 OK
 
 ## 添加绑定
 
-通用添加仪器控用户接口
+通用添加仪器控节点绑定接口
 
 ```
 POST /user/node
@@ -92,4 +93,24 @@ Status: 200 OK
 
 ``` javascript
 Status: 400 Bad Request
+```
+
+## 解除绑定
+
+通用解除仪器控节点绑定接口
+
+```
+DELETE /user/node/:id
+```
+
+### 响应
+
+``` javascript
+Status: 200 OK
+-
+true
+```
+
+``` javascript
+Status: 404 没有找到对应的绑定信息
 ```
