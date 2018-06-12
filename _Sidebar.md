@@ -9,11 +9,11 @@
 
 ## API
 
-### [User](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_User)
+### [User](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户信息)
 
-* [API(v2 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_User)
-    * [身份认证](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_Auth)
-    * [用户信息](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_User)
+* [API(v2 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户信息)
+    * [身份认证](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_身份认证)
+    * [用户信息](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户信息)
     * [模板邮件](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_Mail)
     * [节点绑定](http://github.com/17kong/yiqikong-wiki/wiki/APIv2_节点绑定)
 
