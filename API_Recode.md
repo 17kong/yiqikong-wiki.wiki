@@ -24,8 +24,8 @@ Status: 200 OK
   "samples":"123", // 样品数
   "feedback":"", // 反馈
   "yiqikong_id":"7065" // 仪器控使用记录id
-  "use_type_desc":"", // 备注
-  "equipment_base64":"" // 图片base64
+  "remarks":"", // 备注
+  "eq_image_base64":"" // 图片base64
 }
 ~~~
 
@@ -45,8 +45,8 @@ GET /record
   "end_time": '1528612584', // 测样开始时间
   "status": ["in", 1, 2, 3]
   "feedback":"", // 反馈
-  "use_type_desc":"", // 备注
-  "equipment_base64":"" // 图片base64
+  "remarks":"", // 备注
+  "eq_image_base64":"" // 图片base64
   "sortby": "name", // 排序字段
   "order": "desc", // 排序方式
   "limit": [0, 20], // 分页筛选
