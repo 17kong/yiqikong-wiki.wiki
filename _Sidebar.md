@@ -5,7 +5,7 @@
 ## Gateway
 
 ### 仪器控网关
-* [Gateway(node)](http://github.com/17kong/yiqikong-wiki/wiki/17Kong_Gateway)
+* [API(v1 Restful)](http://github.com/17kong/yiqikong-wiki/wiki/API_仪器控网关)
 
 ## API
 

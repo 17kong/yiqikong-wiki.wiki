@@ -47,7 +47,7 @@ path: /gateway/signup
     // 可以置空
   },
   'BODY': {
-    'username': 'genee',
+    'email': '17kong.dev@geneegroup.com',
     'code': 'qwer',
     'password': 'Az123456'
   }

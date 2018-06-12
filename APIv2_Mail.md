@@ -12,6 +12,11 @@
 POST /mail
 ```
 
+> 目前模板名称包含如下:
+> * activation 激活
+> * regCode 注册验证码
+> * resetCode 找回密码
+
 ### 参数
 
 ``` javascript
