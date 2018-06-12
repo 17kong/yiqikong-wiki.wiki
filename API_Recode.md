@@ -25,7 +25,6 @@ Status: 200 OK
   "feedback":"", // 反馈
   "yiqikong_id":"7065" // 仪器控使用记录id
   "remarks":"", // 备注
-  "eq_image_base64":"" // 图片base64
 }
 ~~~
 
@@ -46,7 +45,6 @@ GET /record
   "status": ["in", 1, 2, 3]
   "feedback":"", // 反馈
   "remarks":"", // 备注
-  "eq_image_base64":"" // 图片base64
   "sortby": "name", // 排序字段
   "order": "desc", // 排序方式
   "limit": [0, 20], // 分页筛选
