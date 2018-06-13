@@ -16,7 +16,8 @@ GET /equipment/address
 
 ``` javascript
 {
-    "equipment": "hjk2j3nereyeih12ehda" // uuid
+    "equipment": "hjk2j3nereyeih12ehda", // uuid
+    "type": "jarvis", // 地址类型
 }
 ```
 
