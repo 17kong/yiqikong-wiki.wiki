@@ -65,7 +65,8 @@ Status: 200 OK
       "status":"0",
       "samples":"123", // 样品数
       "feedback":"", // 反馈
-      "yiqikong_id":"7065" // 仪器控用户ID
+      "yiqikong_id":"7065", // 仪器控用户ID
+      "remarks":"" // 备注
     },
     ...
   ]
