@@ -16,6 +16,7 @@
     * [用户信息](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户信息)
     * [模板邮件](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_Mail)
     * [节点绑定](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_节点绑定)
+    * [用户关注](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户关注)
 
 ### [Equipment](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_仪器服务)
 
