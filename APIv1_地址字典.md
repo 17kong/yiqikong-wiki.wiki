@@ -16,7 +16,7 @@ GET /equipment/address
 
 ``` javascript
 {
-    
+    "equipment": "hjk2j3nereyeih12ehda" // uuid
 }
 ```
 
