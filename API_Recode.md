@@ -23,7 +23,7 @@ Status: 200 OK
   "status":"0",
   "samples":"123", // 样品数
   "feedback":"", // 反馈
-  "yiqikong_id":"7065" // 仪器控使用记录id
+  "yiqikong_id":"7065" // 仪器控用户ID
   "remarks":"", // 备注
 }
 ~~~
@@ -38,13 +38,9 @@ GET /record
 ``` javascript
 {
   "equipment": 1, // 仪器控仪器ID
-  "user": 1, // gappe_id
-  "user_name": 2, // 用户名称
-  "start_time": '1528612584', // 测样开始时间
-  "end_time": '1528612584', // 测样开始时间
-  "status": ["in", 1, 2, 3]
-  "feedback":"", // 反馈
-  "remarks":"", // 备注
+  "user": 1, // yiqikong_id
+  "start_time": ["bt", "2018-06-04 00:00:00", "2018-06-05 00:00:00"], // 开始时间
+  "end_time": ["bt", "2018-06-04 00:00:00", "2018-06-05 00:00:00"], // 结束开始时间
   "sortby": "name", // 排序字段
   "order": "desc", // 排序方式
   "limit": [0, 20], // 分页筛选
@@ -60,16 +56,16 @@ Status: 200 OK
   "data": [
     {
       "id":"2", // yiqikong_recode 记录id
-	  "user":"95057", // gappe_id
-	  "user_name":"李四", // 用户名称
-	  "equipment":"93724601f8c10f4953face21c4e9a472ef43cc46", // 仪器控仪器ID
-	  "equipment_name":"仪器", // 仪器名称
-	  "start_time":"1528612584", // 开始时间
-	  "end_time":"0", // 结束时间
-	  "status":"0",
-	  "samples":"123", // 样品数
-	  "feedback":"", // 反馈
-	  "yiqikong_id":"7065" // 仪器控使用记录id
+      "user":"95057", // gappe_id
+      "user_name":"李四", // 用户名称
+      "equipment":"93724601f8c10f4953face21c4e9a472ef43cc46", // 仪器控仪器ID
+      "equipment_name":"仪器", // 仪器名称
+      "start_time":"1528612584", // 开始时间
+      "end_time":"0", // 结束时间
+      "status":"0",
+      "samples":"123", // 样品数
+      "feedback":"", // 反馈
+      "yiqikong_id":"7065" // 仪器控用户ID
     },
     ...
   ]
