@@ -13,8 +13,8 @@ GET /record/:id
 Status: 200 OK
 -
 {
-  "id":"2", // yiqikong_recode 记录id
-  "user":"95057", // gappe_id
+  "id":"2", // yiqikong_record 使用记录id
+  "user":"95057", // gapper_id
   "user_name":"李四", // 用户名称
   "equipment":"93724601f8c10f4953face21c4e9a472ef43cc46", // 仪器控仪器ID
   "equipment_name":"仪器", // 仪器名称
@@ -55,7 +55,7 @@ Status: 200 OK
   "total": N,
   "data": [
     {
-      "id":"2", // yiqikong_recode 记录id
+      "id":"2", // yiqikong_record 记录id
       "user":"95057", // gappe_id
       "user_name":"李四", // 用户名称
       "equipment":"93724601f8c10f4953face21c4e9a472ef43cc46", // 仪器控仪器ID
