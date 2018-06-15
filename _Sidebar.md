@@ -47,10 +47,10 @@
 * [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
     * [审核](https://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
 
-### [Recode](https://github.com/17kong/yiqikong-wiki/wiki/API_Recode)
+### [Record](https://github.com/17kong/yiqikong-wiki/wiki/API_Record)
 
-* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Recode)
-    * [使用记录](https://github.com/17kong/yiqikong-wiki/wiki/API_Recode)
+* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Record)
+    * [使用记录](https://github.com/17kong/yiqikong-wiki/wiki/API_Record)
 
 ## 附录
 

@@ -1,13 +1,42 @@
 # 用户关联
 
-* [获取审批](#user-content-获取审批)
+* [获取单个审批](#user-content-获取单个审批)
+* [获取多个审批](#user-content-获取多个审批)
 * [添加审批](#user-content-添加审批)
 * [修改审批](#user-content-修改审批)
 * [删除审批](#user-content-删除审批)
 
 > 请及时更新文档 任何人发现文档和接口不符请及时通知团队维护者
 
-## 获取审批
+## 获取单个审批
+
+通用获取仪器控审批信息
+
+```
+GET /approval/:id
+```
+
+> 此处id可以传递仪器控id, 微信id, 或邮箱任意一种
+
+### 响应
+
+``` javascript
+Status: 200 OK
+-
+{
+    "id": "1", // ID
+    "source_name": "eq_reserv", // 审批类型
+    "source_id": "1", // 对应资源的Yiqikong ID
+    "user_id": "1", // 用户ID
+    "equipment_id": "abcde123", // Yiqikong uuid
+    "status": "0", //状态 0--待审批, 1--通过, 2--驳回
+    "dtstart": "2018-01-01 10:00:00"
+    "dtend": "2018-01-01 11:00:00"
+    "ctime": "2018-01-01 12:00:00" // 记录创建时间
+  }
+```
+
+## 获取多个审批
 
 通用获取仪器控审批信息
 
