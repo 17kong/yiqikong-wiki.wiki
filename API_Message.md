@@ -21,7 +21,7 @@ GET /user/client
 {
   "user_id": "1", // 用户昵称
   "client_id": "support@17kong.com", // 客户端ID(RegID、邮箱、手机号、微信账号)
-  "type": "2", // 类型(App、邮箱、短信、微信)
+  "type": "2", // 类型(IOS、Android、邮箱、短信、微信)
   "sortby": "name", // 排序字段
   "order": "desc", // 排序方式
   "limit": [0, 20], // 分页筛选

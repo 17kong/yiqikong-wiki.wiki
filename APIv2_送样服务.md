@@ -17,6 +17,14 @@ GET /sample/:id
 
 > 此处id为仪器控-送样id
 
+### 参数
+
+``` javascript
+{
+  "token": "1xbc", // 唯一标示，APP生成，为了新增时查找相关送样
+}
+```
+
 ### 响应
 
 ``` javascript
@@ -36,6 +44,7 @@ Status: 200 OK
   "success_samples": 3, // 送样成功数
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
+  "token": "1xbc", // 唯一标示
   "description": "描述", // 描述
   "status": 1, // 送样状态 {1: 申请, 2: 批准, 3: 拒绝, 4: 取消, 5: 测试}
   "state": 1, // 该订单状态
@@ -96,6 +105,7 @@ Status: 200 OK
       "success_samples": 3, // 送样成功数
       "source_name": "swu", // 来源
       "source_id": 1, // 来源id
+      "token": "1xbc", // 唯一标示
       "description": "描述", // 描述
       "status": 1, // 送样状态 {1: 申请, 2: 批准, 3: 拒绝, 4: 取消, 5: 测试}
       "state": 1, // 该订单状态
@@ -130,6 +140,7 @@ POST /sample
   "success_samples": 3, // 送样成功数
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
+  "token": "1xbc", // 唯一标示
   "description": "描述", // 描述
   "status": 1, // 送样状态 {1: 申请, 2: 批准, 3: 拒绝, 4: 取消, 5: 测试}
   "state": 1, // 该订单状态
@@ -155,6 +166,7 @@ Status: 200 OK
   "success_samples": 3, // 送样成功数
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
+  "token": "1xbc", // 唯一标示
   "description": "描述", // 描述
   "status": 1, // 送样状态 {1: 申请, 2: 批准, 3: 拒绝, 4: 取消, 5: 测试}
   "state": 1, // 该订单状态
@@ -215,6 +227,7 @@ Status: 200 OK
   "success_samples": 3, // 送样成功数
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
+  "token": "1xbc", // 唯一标示
   "description": "描述", // 描述
   "status": 1, // 送样状态 {1: 申请, 2: 批准, 3: 拒绝, 4: 取消, 5: 测试}
   "state": 1, // 该订单状态
