@@ -17,7 +17,9 @@ GET /user/equipment:id
 
 ``` javascript
 {
-  "gapperId": "1", // Gapper ID
+  "gapperId": "1", // 可选 Gapper ID
+  "type": 1, // 可选 类型
+  "equipment": ['in', '93724601f8c10f4953face21c4e9a472ef43cc46'], // 可选 仪器
 }
 ```
 

@@ -6,7 +6,7 @@
 
 ### 登录
 
-#### path: /gateway/auth
+#### path: /auth
 
 ##### 请求
 ``` javascript
@@ -38,7 +38,7 @@
 
 ### 注册
 
-path: /gateway/signup
+path: /signup
 
 ##### 请求
 ``` javascript
@@ -147,7 +147,7 @@ path: /gateway/signup
 
 #### 续签 Token
 
-* path: /gateway/refresh_token
+* path: /refresh_token
 
 ##### 请求
 ``` javascript
