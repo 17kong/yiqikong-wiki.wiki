@@ -32,10 +32,10 @@
 * [API(v2 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
     * [送样服务](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
 
-### [Reserve](https://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+### [Reserve](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_预约服务)
 
-* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
-    * [预约服务](https://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_预约服务)
+    * [预约服务](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_预约服务)
 
 ### [Message](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
 
