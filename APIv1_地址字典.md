@@ -27,15 +27,15 @@ GET /address
 Status: 200 OK
 -
 {
-	"total": 1,
-	"data": {
-		"jarvis": {
-			"site": "geneegroup",
-			"type": "jarvis",
-			"url": "10.1.10.139",
-			"port": "80",
-			"path": "/jarvis"
-		}
-	}
+  "total": 1,
+  "data": {
+      "jarvis": {
+      "site": "geneegroup",
+      "type": "jarvis",
+      "url": "10.1.10.139",
+      "port": "80",
+      "path": "/jarvis"
+    }
+  }
 }
 ```
