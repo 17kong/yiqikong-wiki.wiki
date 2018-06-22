@@ -9,14 +9,14 @@
 > 通用获取仪器控多地址接口
 
 ```
-GET /equipment/address
+GET /address
 ```
 
 ### 参数
 
 ``` javascript
 {
-    "equipment": "hjk2j3nereyeih12ehda", // uuid
+    "site": "geneegroup", // uuid
     "type": "jarvis", // 地址类型
 }
 ```
@@ -27,13 +27,15 @@ GET /equipment/address
 Status: 200 OK
 -
 {
-  "total": 200,
-  "data": [
-    {
-      "type": "jarvis", //地址类型
-      "address": "172.17.42.1", // 地址
-    },
-    ...
-  ]
+	"total": 1,
+	"data": {
+		"jarvis": {
+			"site": "geneegroup",
+			"type": "jarvis",
+			"url": "10.1.10.139",
+			"port": "80",
+			"path": "/jarvis"
+		}
+	}
 }
 ```
