@@ -209,6 +209,7 @@ Status: 200 OK
 DELETE /charge/:id
 ```
 > 全部删除操作均是将state设置为3，而非从数据库删除
+
 > :id 不传的情况下，接口将根据传入的source_name和source_id进行更新。若均未查到，则返回404
 
 ### 参数
@@ -223,5 +224,7 @@ DELETE /charge/:id
 ### 响应
 
 ``` javascript
+Status: 200 OK
+-
 true
 ```
