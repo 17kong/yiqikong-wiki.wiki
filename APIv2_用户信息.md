@@ -25,7 +25,9 @@ Status: 200 OK
   "id": 1, // 用户ID
   "gapper_id": 1, // GapperID
   "email": "support@17kong.com", // 邮箱
-  "name": "仪器控" // 用户昵称
+  "name": "仪器控", // 用户昵称
+  "from": "2010-01-01", // 所在开始时间
+  "to": "2018-01-01" // 所在结束时间
 }
 ```
 
@@ -62,7 +64,9 @@ Status: 200 OK
     "id": 1, // 用户ID
     "gapper_id": 1, // GapperID
     "email": "support@17kong.com", // 邮箱
-    "name": "仪器控" // 用户昵称
+    "name": "仪器控", // 用户昵称
+    "from": "2010-01-01", // 所在开始时间
+    "to": "2018-01-01" // 所在结束时间
   }
 ]
 ```
@@ -95,7 +99,9 @@ Status: 200 OK
   "id": 1, // 用户ID
   "gapper_id": 1, // GapperID
   "email": "support@17kong.com", // 邮箱
-  "name": "仪器控" // 用户昵称
+  "name": "仪器控", // 用户昵称
+  "from": "2010-01-01", // 所在开始时间
+  "to": "2018-01-01" // 所在结束时间
 }
 ```
 

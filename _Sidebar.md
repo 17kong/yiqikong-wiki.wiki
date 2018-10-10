@@ -1,5 +1,6 @@
 ## [开始](https://github.com/17kong/yiqikong-wiki/wiki/Home)
 
+* [使用](https://github.com/17kong/yiqikong-wiki/wiki/使用)
 * [部署](https://github.com/17kong/yiqikong-wiki/wiki/Deploy)
 
 ## Gateway
