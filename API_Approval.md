@@ -49,6 +49,7 @@ GET /approval
 
 ``` javascript
 {
+  "keyword": "3D", //通用模糊搜索，可以搜仪器名称、使用者姓名或审批类型(培训申请、使用预约、送样预约)
   "source_name": "eq_reserv", // 审批类型
   "source_id": "1", // 对应资源的Yiqikong ID
   "user_id": "1", // 用户ID
@@ -67,6 +68,7 @@ GET /approval
 Status: 200 OK
 -
 [
+  total: "100", //审批消息总数，
   {
     "id": "1", // ID
     "source_name": "eq_reserv", // 审批类型

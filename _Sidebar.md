@@ -33,15 +33,16 @@
 * [API(v2 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
     * [送样服务](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
 
-### [Reserve](https://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+### [Reserve](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_预约服务)
 
-* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
-    * [预约服务](https://github.com/17kong/yiqikong-wiki/wiki/API_Reserve)
+* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_预约服务)
+    * [预约服务](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_预约服务)
 
 ### [Message](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
 
 * [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
-    * [用户关联](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
+	* [消息服务](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
+    * [用户关联](https://github.com/17kong/yiqikong-wiki/wiki/API_Message_User)
 
 ### [Approval](https://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
 
@@ -52,6 +53,11 @@
 
 * [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Record)
     * [使用记录](https://github.com/17kong/yiqikong-wiki/wiki/API_Record)
+
+### [Charge](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_收费记录)
+
+* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_收费记录)
+    * [收费记录](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_收费记录)
 
 ## 附录
 
