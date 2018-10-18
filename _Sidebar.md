@@ -41,7 +41,8 @@
 ### [Message](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
 
 * [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
-    * [用户关联](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
+	* [消息服务](https://github.com/17kong/yiqikong-wiki/wiki/API_Message)
+    * [用户关联](https://github.com/17kong/yiqikong-wiki/wiki/API_Message_User)
 
 ### [Approval](https://github.com/17kong/yiqikong-wiki/wiki/API_Approval)
 
