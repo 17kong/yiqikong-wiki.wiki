@@ -21,7 +21,7 @@ GET /reserve/:id
 
 ``` javascript
 {
-  "uuid": "1xbc", // 唯一标示，APP生成，为了新增时查找相关预约
+  "token": "4415297e3af8c", // 唯一标示，APP生成，为了新增时查找相关预约
 }
 ```
 
@@ -43,7 +43,7 @@ Status: 200 OK
   "description": "描述", // 描述
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
-  "uuid": "1xbc", // 唯一标示
+  "token": "4415297e3af8c", // 唯一标示
   "type": 0, // 预约类型 (0预约 3非预约)
   "state": 1, // 该订单状态 (0排队中 1成功 2失败 3取消)
   "approval": 1, // 审批状态 
@@ -101,7 +101,7 @@ Status: 200 OK
       "description": "描述", // 描述
       "source_name": "swu", // 来源
       "source_id": 1, // 来源id
-      "uuid": "1xbc", // 唯一标示
+      "token": "4415297e3af8c", // 唯一标示 
       "type": 0, // 预约类型 (0预约 3非预约)
       "state": 1, // 该订单状态 (0排队中 1成功 2失败 3取消)
       "approval": 1, // 审批状态 
@@ -131,7 +131,7 @@ POST /reserve
   "title": "标题", // 标题
   "description": "描述", // 描述
   "source_name": "swu", // 来源
-  "uuid": "1xbc", // 唯一标示
+  "token": "4415297e3af8c", // 唯一标示 
 }
 ```
 
@@ -153,7 +153,7 @@ Status: 200 OK
   "description": "描述", // 描述
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
-  "uuid": "1xbc", // 唯一标示
+  "token": "4415297e3af8c", // 唯一标示 
   "type": 0, // 预约类型 (0预约 3非预约)
   "state": 1, // 该订单状态 (0排队中 1成功 2失败 3取消)
   "approval": 1, // 审批状态 
@@ -189,6 +189,7 @@ PUT /reserve/:id
   "state": 1, // 该订单状态
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
+  "token": "4415297e3af8c", // 唯一标示 
 }
 ```
 
@@ -210,7 +211,7 @@ Status: 200 OK
   "description": "描述", // 描述
   "source_name": "swu", // 来源
   "source_id": 1, // 来源id
-  "uuid": "1xbc", // 唯一标示
+  "token": "4415297e3af8c", // 唯一标示 
   "type": 0, // 预约类型 (0预约 3非预约)
   "state": 1, // 该订单状态 (0排队中 1成功 2失败 3取消)
   "approval": 1, // 审批状态 
