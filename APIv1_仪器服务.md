@@ -49,6 +49,7 @@ Status: 200 OK
   "can_sample": 1, // 是否接受送样
   "need_approval": 0, // 是否需要审核
   "need_training": 0, // 是否需要培训
+  "tags": "化学", // 仪器标签
 }
 ```
 
