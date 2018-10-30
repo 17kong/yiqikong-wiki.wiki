@@ -26,7 +26,7 @@
     * [仪器服务](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_仪器服务)
     * [仪器培训](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_仪器培训)
     * [地址字典](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_地址字典)
-    * [仪器使用](https://bitbucket.org/genee-stark-industries/jarvis/wiki/Friday_Use)
+    * [仪器使用](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_仪器使用)
 
 ### [Sample](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_送样服务)
 
