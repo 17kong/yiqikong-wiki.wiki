@@ -47,6 +47,8 @@ Status: 200 OK
   "latitude": 69.23212, // 经度
   "can_reserv": 1, // 是否接受预约
   "can_sample": 1, // 是否接受送样
+  "sample_lock": 1, // 是否锁定仪器负责人对该仪器的送样设置
+  "reserv_lock": 1, // 是否锁定仪器负责人对该仪器的预约设置
   "need_approval": 0, // 是否需要审核
   "need_training": 0, // 是否需要培训
   "tags": "化学", // 仪器标签
@@ -112,6 +114,8 @@ Status: 200 OK
   "latitude": 69.23212, // 经度
   "can_reserv": 1, // 是否接受预约
   "can_sample": 1, // 是否接受送样
+  "sample_lock": 1, // 是否锁定仪器负责人对该仪器的送样设置
+  "reserv_lock": 1, // 是否锁定仪器负责人对该仪器的预约设置
   "need_approval": 0, // 是否需要审核
   "need_training": 0, // 是否需要培训
 }
