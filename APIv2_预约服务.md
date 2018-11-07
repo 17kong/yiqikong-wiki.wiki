@@ -35,6 +35,10 @@ Status: 200 OK
   "equipment": 1, // 仪器控仪器id
   "user": 1, // 仪器控用户id
   "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "operator": 1, // 操作者id
   "start_time": "1529655889", // 开始时间
   "end_time": "1529655889", // 结束时间
@@ -93,6 +97,10 @@ Status: 200 OK
       "equipment": 1, // 仪器控仪器id
       "user": 1, // 仪器控用户id
       "user_name": "Doe john", // 仪器控用户姓名
+      "lab_name": "Lab", // 课题组名称
+      "project_name": "Lab", // 送样关联项目名称
+      "phone": "13900000000", // 用户联系电话
+      "address": "Doe John", // 用户地址
       "operator": 1, // 操作者id
       "start_time": "1529655889", // 开始时间
       "end_time": "1529655889", // 结束时间
@@ -125,6 +133,10 @@ POST /reserve
 {
   "user": 1, // 仪器控用户id
   "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "equipment": 1, // 仪器控仪器id
   "start_time": "1529683200", // 开始时间
   "end_time": "1529683200", // 结束时间
@@ -145,6 +157,10 @@ Status: 200 OK
   "equipment": 1, // 仪器控仪器id
   "user": 1, // 仪器控用户id
   "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "operator": 1, // 操作者id
   "start_time": "1529655889", // 开始时间
   "end_time": "1529655889", // 结束时间
@@ -179,6 +195,10 @@ PUT /reserve/:id
   "equipment": 1, // 仪器控仪器id
   "user": 1, // 仪器控用户id
   "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "start_time": "1529655889", // 开始时间
   "end_time": "1529655889", // 结束时间
   "ctime": "2018-06-05 00:00:00", // 创建时间
@@ -203,6 +223,10 @@ Status: 200 OK
   "equipment": 1, // 仪器控仪器id
   "user": 1, // 仪器控用户id
   "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "operator": 1, // 操作者id
   "start_time": "1529655889", // 开始时间
   "end_time": "1529655889", // 结束时间

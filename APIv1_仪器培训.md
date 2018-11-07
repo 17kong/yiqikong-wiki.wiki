@@ -22,6 +22,8 @@ Status: 200 OK
   "equipment": "93724601f8c10f4953face21c4e9a472ef43cc46", // 仪器uuid
   "user": 1, // 用户仪器控id
   "user_name": "Doe John", // 用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "address": "Doe John", // 用户地址
   "user_local": 1, // 用户本地id
   "status": 0, // 培训状态
   "source_name": "swu", // 节点
@@ -64,6 +66,8 @@ Status: 200 OK
   "equipment": "93724601f8c10f4953face21c4e9a472ef43cc46", // 仪器uuid
   "user": 1, // 用户仪器控id
   "user_name": "Doe John", // 用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "address": "Doe John", // 用户地址
   "user_local": 1, // 用户本地id
   "status": 0, // 培训状态
   "source_name": "swu", // 节点
