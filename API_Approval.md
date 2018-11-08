@@ -25,6 +25,12 @@ Status: 200 OK
 -
 {
     "id": "1", // ID
+    "user_name": "Doe john", // 仪器控用户姓名
+    "lab_name": "Lab", // 课题组名称
+  	"group_name": "Group", // 组织机构名称
+  	"project_name": "Lab", // 送样关联项目名称
+    "phone": "13900000000", // 用户联系电话
+    "address": "Doe John", // 用户地址
     "source_name": "eq_reserv", // 审批类型
     "source_id": "1", // 对应资源的Yiqikong ID
     "user_id": "1", // 用户ID
@@ -71,6 +77,12 @@ Status: 200 OK
   total: "100", //审批消息总数，
   {
     "id": "1", // ID
+    "user_name": "Doe john", // 仪器控用户姓名
+    "lab_name": "Lab", // 课题组名称
+  	"group_name": "Group", // 组织机构名称
+  	"project_name": "Lab", // 送样关联项目名称
+    "phone": "13900000000", // 用户联系电话
+    "address": "Doe John", // 用户地址
     "source_name": "eq_reserv", // 审批类型
     "source_id": "1", // 对应资源的Yiqikong ID
     "user_id": "1", // 用户ID
@@ -113,6 +125,12 @@ Status: 200 OK
 -
 {
   "id": "1", // ID
+  "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "group_name": "Group", // 组织机构名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "source_name": "eq_reserv", // 审批类型
   "source_id": "1", // 对应资源的Yiqikong ID
   "user_id": "1", // 用户ID
@@ -158,6 +176,12 @@ Status: 200 OK
 -
 {
   "id": "1", // ID
+  "user_name": "Doe john", // 仪器控用户姓名
+  "lab_name": "Lab", // 课题组名称
+  "group_name": "Group", // 组织机构名称
+  "project_name": "Lab", // 送样关联项目名称
+  "phone": "13900000000", // 用户联系电话
+  "address": "Doe John", // 用户地址
   "source_name": "eq_reserv", // 审批类型
   "source_id": "1", // 对应资源的Yiqikong ID
   "user_id": "1", // 用户ID
