@@ -13,7 +13,7 @@
 ``` javascript
 {
   'HEADER': {
-    'x-firday-version': '1.0'
+    'x-friday-version': '1.0'
   }
 }
 ```
