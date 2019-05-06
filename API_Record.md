@@ -87,6 +87,8 @@ POST /feedback
 ``` javascript
 {
   "record": 1, // 仪器控使用记录id
+  "source_name": "geneegroup", // 仪器控使用记录source_name
+  "source_id": 1, // 仪器控使用记录source_id
   "status": 1, // 反馈状态 {0: 未反馈, 1: 正常, -1: 故障}
   "samples": 1, // 样品数
   "feedback": "备注信息", // 备注
@@ -101,6 +103,8 @@ Status: 200 OK
 {
   "id": 1, // 仪器控使用记录反馈id
   "yiqikong_id": 1, // 仪器控用户id
+  "source_name": "geneegroup", // 仪器控使用记录source_name
+  "source_id": 1, // 仪器控使用记录source_id
   "equipment": 1, // 仪器控仪器id
   "record": 1, // 仪器控使用记录id
   "status": 1, // 反馈状态 {0: 未反馈, 1: 正常, -1: 故障}
