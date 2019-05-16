@@ -75,7 +75,8 @@ GET /equipment
 ``` javascript
 {
   "source_name": "swu", // 仪器来源节点
-  "name": "核磁共振波谱仪", // 仪器名称
+  "name_abbr": "核磁共振波谱仪", // 仪器名称
+  "share": "1", // 仪器是否共享
   "sortby": "name", // 排序字段
   "order": "desc", // 排序方式
   "limit": [0, 20], // 分页筛选
