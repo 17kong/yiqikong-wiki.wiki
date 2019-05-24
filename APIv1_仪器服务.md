@@ -76,6 +76,7 @@ GET /equipment
 {
   "source_name": "swu", // 仪器来源节点
   "name_abbr": "核磁共振波谱仪", // 仪器名称
+  "uuid": ['in', '2c05a4f754f4bfdf4e0b0e487c14aa0c7fc45376', '66835801fde83e6e7fd2fb56b466c5ea04d30c54'], // 仪器uuid
   "share": "1", // 仪器是否共享
   "sortby": "name", // 排序字段
   "order": "desc", // 排序方式
