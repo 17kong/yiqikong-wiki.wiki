@@ -15,6 +15,7 @@
 * [API(v2 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户信息)
     * [身份认证](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_身份认证)
     * [用户信息](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户信息)
+    * [用户角色](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户角色)
     * [用户仪器信息](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_用户仪器信息)
     * [模板邮件](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_Mail)
     * [节点绑定](https://github.com/17kong/yiqikong-wiki/wiki/APIv2_节点绑定)
