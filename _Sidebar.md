@@ -59,6 +59,11 @@
 * [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_收费记录)
     * [收费记录](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_收费记录)
 
+### [Sax](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_统计信息)
+
+* [API(v1 Restful)](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_统计信息)
+    * [统计信息](https://github.com/17kong/yiqikong-wiki/wiki/APIv1_统计信息)
+
 ## 附录
 
 * [改动日志](https://github.com/17kong/yiqikong-wiki/blob/master/CHANGELOG.md)
